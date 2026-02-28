@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Analysis Result</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div class="container">
+        <h1>Analysis Result</h1>
+
+        <h2>Product: {{ product_name }}</h2>
+
+        <p><strong>Quality Score:</strong> {{ quality_score }}</p>
+        <p><strong>Fake Probability:</strong> {{ fake_status }}</p>
+        <p><strong>Value for Money:</strong> {{ value_status }}</p>
+
+        <a href="/">Analyze Another Product</a>
+    </div>
+</body>
+</html>
